@@ -3,5 +3,5 @@ variable "region" {
 }
 
 variable "bucket_name" {
-  default = "my-jenkins-terraform-bucket-12345"
+  default = "my-jenkins-terraform-bucket-kalpithacm-147"
 }
